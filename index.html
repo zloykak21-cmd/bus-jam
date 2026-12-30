@@ -1,32 +1,13 @@
 <!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="theme-color" content="#f5f1e9">
-<link rel="manifest" href="manifest.json">
-<link rel="stylesheet" href="style.css">
-<title>Bus Jam</title>
-</head>
-<body>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#a9d8f0"><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+<title>Color Stop</title></head><body>
 <main class="app">
-  <header><div><div class="eyebrow">СПОКОЙНАЯ ИГРА</div><h1>Bus Jam <span>🚌</span></h1></div><button id="sound" class="icon-btn" aria-label="Звук">🔊</button></header>
-  <section class="topline"><span id="levelLabel">Уровень 1</span><span id="movesLabel">Ходы: 0</span></section>
-  <div class="progress"><div id="progressBar"></div></div>
-  <section class="scene">
-    <div class="section-title">Остановка</div>
-    <div id="queue" class="queue" aria-label="Пассажиры"></div>
-    <div class="hint" id="hint">Нажми на пассажира, затем на автобус.</div>
-  </section>
-  <section class="buses-wrap">
-    <div class="section-title">Автобусы</div>
-    <div id="buses" class="buses"></div>
-  </section>
-  <footer>
-    <button id="undo" class="secondary">↶ Отменить ход</button>
-    <button id="restart" class="secondary">↻ Заново</button>
-  </footer>
+<header><div class="brand"><div class="logo">🚌</div><div><small>COLOR STOP</small><h1>Bus Jam</h1></div></div><div class="stats"><div><small>УРОВЕНЬ</small><b id="level">1</b></div><div><small>МОНЕТЫ</small><b id="coins">0</b></div></div></header>
+<section class="mission"><div><b>Освободи остановку</b><span id="subtitle">Подбирай автобус под пассажиров первого ряда</span></div><div class="bar"><i id="bar"></i></div></section>
+<section class="road"><div class="skyline"><span>☁️</span><span>☁️</span></div><div class="roadcaption">АВТОБУСЫ НА ОСТАНОВКЕ</div><div id="buses" class="buses"></div><div class="roadline"></div></section>
+<section class="platform"><div class="rowhead"><b>ОЧЕРЕДЬ ПАССАЖИРОВ</b><span id="counter"></span></div><div class="queueframe"><div id="queue" class="queue"></div></div><div class="help" id="help">Выбери автобус, который подходит пассажирам первого ряда.</div><div class="actions"><button id="undo">↶ Отмена</button><button id="hint">✦ Подсказка</button><button id="restart">↻ Заново</button></div></section>
 </main>
-<div id="modal" class="modal hidden"><div class="dialog"><div class="party">🎉🚌🎉</div><h2>Все пассажиры на месте!</h2><p id="winText">Отличная работа.</p><button id="next">Следующий уровень</button></div></div>
-<script src="game.js"></script>
-</body></html>
+<div id="modal" class="modal hidden"><div class="dialog"><div id="emoji">🎉</div><h2 id="resultTitle">Остановка свободна!</h2><p id="resultText"></p><button id="continue">Следующий уровень</button></div></div>
+<script src="game.js"></script><script>if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js');</script></body></html>
