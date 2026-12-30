@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#f5f1e9">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<title>Bus Jam</title>
+</head>
+<body>
+<main class="app">
+  <header><div><div class="eyebrow">СПОКОЙНАЯ ИГРА</div><h1>Bus Jam <span>🚌</span></h1></div><button id="sound" class="icon-btn" aria-label="Звук">🔊</button></header>
+  <section class="topline"><span id="levelLabel">Уровень 1</span><span id="movesLabel">Ходы: 0</span></section>
+  <div class="progress"><div id="progressBar"></div></div>
+  <section class="scene">
+    <div class="section-title">Остановка</div>
+    <div id="queue" class="queue" aria-label="Пассажиры"></div>
+    <div class="hint" id="hint">Нажми на пассажира, затем на автобус.</div>
+  </section>
+  <section class="buses-wrap">
+    <div class="section-title">Автобусы</div>
+    <div id="buses" class="buses"></div>
+  </section>
+  <footer>
+    <button id="undo" class="secondary">↶ Отменить ход</button>
+    <button id="restart" class="secondary">↻ Заново</button>
+  </footer>
+</main>
+<div id="modal" class="modal hidden"><div class="dialog"><div class="party">🎉🚌🎉</div><h2>Все пассажиры на месте!</h2><p id="winText">Отличная работа.</p><button id="next">Следующий уровень</button></div></div>
+<script src="game.js"></script>
+</body></html>
